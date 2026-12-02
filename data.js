@@ -112,4 +112,4 @@ const PLATFORMS = [
   }
 ];
 
-const BOARD_UPDATED_AT = "Dec 1, 2026";
+const BOARD_UPDATED_AT = "Dec 2, 2026";
